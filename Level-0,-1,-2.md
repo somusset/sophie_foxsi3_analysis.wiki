@@ -35,3 +35,24 @@ Define the formatter file name f (without the .dat) and the directory where to f
 
 ## LEVEL 2
 
+Note that the calibration files for the CdTe are PRELIMINARY and will not work in particular for spectroscopy on the platinium side
+
+    FILE0 = f+'_lvl0.sav'  
+    FILE1 = f+'_lvl1.sav'  
+    cal0 = science_dir+'calibration_data\peaks_det105.sav'  
+    cal2 = science_dir+'calibration_data\peaks_det106.sav'  
+    cal4 = science_dir+'calibration_data\peaks_det102.sav'  
+    cal6 = science_dir+'calibration_data\peaks_det101.sav'  
+    cal3 = science_dir+'calibration_data\peaks_fe_3am_cdte_fec7_ht70_lt10.sav'  
+    cal5 = science_dir+'calibration_data\peaks_fe_3am_cdte_fec9_Al-side.sav'  
+    data_lvl2_D3 = foxsi_level1_to_level2( file0, file1, det=3, calib=cal3, year=2018, ground=1 )  
+    data_lvl2_D5 = foxsi_level1_to_level2( file0, file1, det=5, calib=cal5, year=2018, ground=1 )  
+    data_lvl2_D0 = foxsi_level1_to_level2( file0, file1, det=0, calib=cal0, year=2018, ground=1 )  
+    data_lvl2_D2 = foxsi_level1_to_level2( file0, file1, det=2, calib=cal2, year=2018, ground=1 )  
+    data_lvl2_D4 = foxsi_level1_to_level2( file0, file1, det=4, calib=cal4, year=2018, ground=1 )  
+    data_lvl2_D6 = foxsi_level1_to_level2( file0, file1, det=6, calib=cal6, year=2018, ground=1 )  
+
+    save, data_lvl2_D0, data_lvl2_D2, data_lvl2_D3, data_lvl2_D4, data_lvl2_D5, data_lvl2_D6, file=f+'_lvl2_si_ground.sav'
+
+
+

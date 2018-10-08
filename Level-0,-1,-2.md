@@ -14,6 +14,8 @@ Define the formatter file name f (without the .dat) and the directory where to f
 
 ## LEVEL 1
 
+For the level1 data, we calculate the payload coordinates: the (x,y) coordinates of the counts are in arcseconds, and the image is rotated to have the solar north on top. I modified the procedure to take into account the geometry of the FOXSI3 CdTe.
+
 ### LEVEL 1 data with all events
     DATA_LVL1_D0 = FOXSI_LEVEL0_TO_LEVEL1(F+'_lvl0.sav', DETECTOR = 0, GROUND=1, only_hv=0)  
     DATA_LVL1_D2 = FOXSI_LEVEL0_TO_LEVEL1(F+'_lvl0.sav', DETECTOR = 2, GROUND=1, only_hv=0)  

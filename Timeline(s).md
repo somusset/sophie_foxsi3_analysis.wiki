@@ -16,5 +16,5 @@ T+447: Moved +2 arc-min pitch
 
 ## Corresponding frame numbers
 
-Frame number corresponding to launch: 6921130
+Frame number corresponding to launch: 6921130  
 Time of launch (in number of seconds): 48617.74

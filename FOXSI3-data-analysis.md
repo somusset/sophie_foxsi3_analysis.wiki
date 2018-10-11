@@ -34,6 +34,7 @@ To plot the lightcurve, you can use the procedure foxsi3_plot_lightcurves_and_er
 ### Wrapper
 
 Create all the plots for a given time bin by calling:
+
      foxsi,2018  
      foxsi3_produce_lightcurves, 8  
 

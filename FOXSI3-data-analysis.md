@@ -10,8 +10,7 @@ Then do `foxsi,2018` to load the parameters and level2 data.
 
 First, we want to look at the number of counts and average countrate for each target and each position.
 
-    `foxsi3_target_summary, total_counts=total_counts, good_events=good_events, bad_events=bad_events, $
- avg_rate_total=avg_rate_total, avg_rate_good=avg_rate_good, loud=0`
+    foxsi3_target_summary, total_counts=total_counts, good_events=good_events, bad_events=bad_events, avg_rate_total=avg_rate_total, avg_rate_good=avg_rate_good, loud=0
 
 Where:
 * `total_counts[k,j]` is the total number of events for detector k and target j

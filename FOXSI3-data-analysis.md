@@ -47,7 +47,8 @@ This is possible for one-dimension data in IDL with the routine kde.pro.
 However, the boundaries a problematic for KDE methods. To make a first try with the FOXSI3 data, I used a simple idea: I duplicated the FOXSI time series, reverse them, and added these to each boundary.
 
 A wrapper procedure can be called to plot the density distributions calculated with kde.pro:  
-    foxsi3_kde_lightcurves, /gauss, nsa=40.  
+
+     foxsi3_kde_lightcurves, /gauss, nsa=40.  
 
 The file foxsi3_kde_lightcurves.pro also contains the function foxsi3_kde.pro.
 

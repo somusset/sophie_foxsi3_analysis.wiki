@@ -38,6 +38,14 @@ Create all the plots for a given time bin by calling:
      foxsi,2018  
      foxsi3_produce_lightcurves, 8  
 
+### Kernel Density Estimation
+
+In time series, different time bins can produce different perceptions of the information. One way to get rid of binning (and therefore less reduce the information contained in the time series) is to perform a kernel density estimation. 
+
+This is possible for one-dimension data in IDL with the routine kde.pro.
+
+However, the boundaries a problematic for KDE methods. To make a first try with the FOXSI3 data, I used a simple idea: I duplicated the FOXSI time series, reverse them, and added these to each boundary.
+
 
 
 

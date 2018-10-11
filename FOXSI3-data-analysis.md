@@ -6,3 +6,7 @@ To launch the FOXSI3 analysis, you need to have:
 
 Then do `foxsi,2018` to load the parameters and level2 data.
 
+## Target summary
+
+First, we want to look at the number of counts and average countrate for each target and each position.
+

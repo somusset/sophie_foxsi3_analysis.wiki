@@ -23,4 +23,14 @@ To plot some of the correlations between those quantities, one can call `foxsi3_
 
 ## Lightcurves
 
+To plot the lightcurves, you need to update the function foxsi_lc.pro to accept year=2018. Once it is done, you can call the procedure:
+
+    lc0 = foxsi_lc(data_lvl2_d0, dt=10, year=2018)
+
+To plot the lightcurve, you can use the procedure foxsi3_plot_lightcurves_and_errors, that will plot the lightcurve and the error (square root of the value) and save it as png.
+
+    foxsi3_plot_lightcurves_and_errors, lc0, 0, /saveplots, dir='C:\Users\SMusset\Documents\GitHub\FOXSI3-analysis\'
+
+
+
 

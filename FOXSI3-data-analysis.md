@@ -19,3 +19,6 @@ Where:
 * `avg_rate_total[k,j]` is average rate of events for detector k and target j
 * `avg_rate_good[k,j]` is the average rate of good events for detector k and target j
 
+To plot some of the correlations between those quantities, one can call `foxsi3_plot_summary_targets.pro`.
+
+

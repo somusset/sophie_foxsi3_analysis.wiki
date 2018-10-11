@@ -27,6 +27,8 @@ To plot the lightcurves, you need to update the function foxsi_lc.pro to accept 
 
     lc0 = foxsi_lc(data_lvl2_d0, dt=10, year=2018)
 
+Note that by default only events with energy between 4 and 15 keV will be taken into accounts. However, there is no selection of good events only the keyword /good is set.
+
 To plot the lightcurve, you can use the procedure foxsi3_plot_lightcurves_and_errors, that will plot the lightcurve and the error (square root of the value) and save it as png.
 
     foxsi3_plot_lightcurves_and_errors, lc0, 0, /saveplots, dir='C:\Users\SMusset\Documents\GitHub\FOXSI3-analysis\'

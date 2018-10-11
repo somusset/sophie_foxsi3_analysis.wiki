@@ -31,6 +31,12 @@ To plot the lightcurve, you can use the procedure foxsi3_plot_lightcurves_and_er
 
     foxsi3_plot_lightcurves_and_errors, lc0, 0, /saveplots, dir='C:\Users\SMusset\Documents\GitHub\FOXSI3-analysis\'
 
+### Wrapper
+
+Create all the plots for a given time bin by calling:
+    foxsi,2018
+    foxsi3_produce_lightcurves, 8
+
 
 
 

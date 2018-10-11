@@ -56,5 +56,8 @@ Note that the calibration files for the CdTe are PRELIMINARY and will not work i
 
     save, data_lvl2_D0, data_lvl2_D2, data_lvl2_D3, data_lvl2_D4, data_lvl2_D5, data_lvl2_D6, file=f+'_lvl2_si_ground.sav'
 
+Note that in those files, the tag `wsmr_time` is set to 0. I added an approximate time by doing the following for all detector level2 data:
 
+    data_lvl2_D0.wsmr_time = 2.*data_lvl2_D0.frame_counter /1000. + 48617.74 ; in seconds
 
+Then I save those in the file `data_180907_111001_lvl2_preliminary_nopointing.sav`.

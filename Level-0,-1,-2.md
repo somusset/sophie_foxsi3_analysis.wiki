@@ -66,6 +66,34 @@ For the level1 data, we calculate the payload coordinates: the (x,y) coordinates
 
     save, DATA_LVL1_D0, DATA_LVL1_D2, DATA_LVL1_D3, DATA_LVL1_D4, DATA_LVL1_D5, DATA_LVL1_D6, file=f+'_lvl1.sav'
 
+### LEVEL 1 with LEVEL 0 created from .log file on Dec 6 2018
+
+     filename = 'foxsi_level0_data.sav'  
+     data_lvl1_D0 = foxsi_level0_to_level1( filename, det=0, /ground, year=2018 )  
+     data_lvl1_D2 = foxsi_level0_to_level1( filename, det=2, /ground, year=2018 )  
+     data_lvl1_D4 = foxsi_level0_to_level1( filename, det=4, /ground, year=2018 )  
+     data_lvl1_D6 = foxsi_level0_to_level1( filename, det=6, /ground, year=2018 )  
+     data_lvl1_D5 = foxsi_level0_to_level1( filename, det=5, /cdte, /ground, year=2018 )  
+     data_lvl1_D3 = foxsi_level0_to_level1( filename, det=3, /cdte, /ground, year=2018 )    
+     save, data_lvl1_d0, data_lvl1_d2, data_lvl1_d3, data_lvl1_d4, data_lvl1_d5, data_lvl1_d6, filename='foxsi_level1_data_ground.sav'  
+
+Message in IDL terminal:
+
+    % RESTORE: Portable (XDR) SAVE/RESTORE file.  
+    % RESTORE: Save file written by SMusset@DESKTOP-2FN0GSE, Thu Dec 06 15:12:18 2018.  
+    % RESTORE: IDL version 8.3 (Win32, x86_64).  
+    % RESTORE: Restored variable: DATA_LVL0_D0.  
+    % RESTORE: Restored variable: DATA_LVL0_D2.  
+    % RESTORE: Restored variable: DATA_LVL0_D3.  
+    % RESTORE: Restored variable: DATA_LVL0_D4.  
+    % RESTORE: Restored variable: DATA_LVL0_D5.  
+    % RESTORE: Restored variable: DATA_LVL0_D6.  
+      Creating data structure.  
+      Calculating livetime…  
+      Checking data and flagging abnormalities.  
+      Done!  
+
+
 ## LEVEL 2
 
 Note that the calibration files for the CdTe are PRELIMINARY and will not work in particular for spectroscopy on the platinium side

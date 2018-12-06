@@ -16,7 +16,31 @@ Define the formatter file name f (without the .dat) and the directory where to f
 
 ### From WSMR .log file
 
-    filename = '36_325_Glesener_FLIGHT_HOT_TM2.log'
+    filename = '36_325_Glesener_FLIGHT_HOT_TM2.log'   
+    data_lvl0_D0 = wsmr_data_to_level0( filename, det=0 )   
+    data_lvl0_D2 = wsmr_data_to_level0( filename, det=2 )   
+    data_lvl0_D3 = wsmr_data_to_level0( filename, det=3 )   
+    data_lvl0_D4 = wsmr_data_to_level0( filename, det=4 )   
+    data_lvl0_D5 = wsmr_data_to_level0( filename, det=5 )   
+    data_lvl0_D6 = wsmr_data_to_level0( filename, det=6 )   
+
+Message I got in the IDL terminal:
+
+Sorry, but util\ is not a valid directory name, and cannot be
+added into the IDL path.
+    Creating data structure.
+    Filling in header info.
+    Filling in ADC values.
+      ASIC        0
+      ASIC        1
+      ASIC        2
+      ASIC        3
+    Identifying hits.
+    Getting housekeeping data.
+    File is flight data.  Flagging post-launch events.
+    Deleting zero frames.
+    Checking data and flagging abnormalities.
+    Done!
 
 ## LEVEL 1
 

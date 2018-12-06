@@ -23,6 +23,7 @@ Define the formatter file name f (without the .dat) and the directory where to f
     data_lvl0_D4 = wsmr_data_to_level0( filename, det=4 )   
     data_lvl0_D5 = wsmr_data_to_level0( filename, det=5 )   
     data_lvl0_D6 = wsmr_data_to_level0( filename, det=6 )   
+    save, data_lvl0_D0, data_lvl0_D2, data_lvl0_D3, data_lvl0_D4, data_lvl0_D5, data_lvl0_d6, file = 'foxsi_level0_data.sav'
 
 Message I got in the IDL terminal:
 

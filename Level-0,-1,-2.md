@@ -3,6 +3,8 @@ Define the formatter file name f (without the .dat) and the directory where to f
 
 ## LEVEL 0
 
+### From GSE file
+
     data_lvl0_D0 = FORMATTER_DATA_TO_LEVEL0(dir+f+'.dat', DETECTOR=0)  
     data_lvl0_D1 = FORMATTER_DATA_TO_LEVEL0(dir+f+'.dat', DETECTOR=1)  
     data_lvl0_D2 = FORMATTER_DATA_TO_LEVEL0(dir+f+'.dat', DETECTOR=2)  
@@ -11,6 +13,10 @@ Define the formatter file name f (without the .dat) and the directory where to f
     data_lvl0_D5 = FORMATTER_DATA_TO_LEVEL0(dir+f+'.dat', DETECTOR=5)  
     data_lvl0_D6 = FORMATTER_DATA_TO_LEVEL0(dir+f+'.dat', DETECTOR=6)  
     save, data_lvl0_D0, data_lvl0_D1, data_lvl0_D2, data_lvl0_D3, data_lvl0_D4, data_lvl0_D5, data_lvl0_D6, file = F+'_lvl0.sav'  
+
+### From WSMR .log file
+
+    filename = '36_325_Glesener_FLIGHT_HOT_TM2.log'
 
 ## LEVEL 1
 

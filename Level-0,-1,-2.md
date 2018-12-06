@@ -26,21 +26,21 @@ Define the formatter file name f (without the .dat) and the directory where to f
 
 Message I got in the IDL terminal:
 
-Sorry, but util\ is not a valid directory name, and cannot be
-added into the IDL path.
-    Creating data structure.
-    Filling in header info.
-    Filling in ADC values.
-      ASIC        0
-      ASIC        1
-      ASIC        2
-      ASIC        3
-    Identifying hits.
-    Getting housekeeping data.
-    File is flight data.  Flagging post-launch events.
-    Deleting zero frames.
-    Checking data and flagging abnormalities.
-    Done!
+    Sorry, but util\ is not a valid directory name, and cannot be  
+    added into the IDL path.  
+      Creating data structure.  
+      Filling in header info.  
+      Filling in ADC values.  
+        ASIC        0  
+        ASIC        1  
+        ASIC        2  
+        ASIC        3  
+      Identifying hits.  
+      Getting housekeeping data.  
+      File is flight data.  Flagging post-launch events.  
+      Deleting zero frames.  
+      Checking data and flagging abnormalities.  
+      Done!  
 
 ## LEVEL 1
 

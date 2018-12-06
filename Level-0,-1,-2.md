@@ -98,6 +98,8 @@ Message in IDL terminal:
 
 Note that the calibration files for the CdTe are PRELIMINARY and will not work in particular for spectroscopy on the platinium side
 
+### from GSE file
+
     FILE0 = f+'_lvl0.sav'  
     FILE1 = f+'_lvl1.sav'  
     cal0 = science_dir+'calibration_data\peaks_det105.sav'  
@@ -120,3 +122,47 @@ Note that in those files, the tag `wsmr_time` is set to 0. I added an approximat
     data_lvl2_D0.wsmr_time = 2.*data_lvl2_D0.frame_counter /1000. + 48617.74 ; in seconds
 
 Then I save those in the file `data_180907_111001_lvl2_preliminary_nopointing.sav`.
+
+### from .log file
+
+    file0 = 'foxsi_level0_data.sav'  
+    file1 = 'foxsi_level1_data_ground.sav'  
+    science_dir='C:...\foxsi-science-fork\'  
+    cal0 = science_dir+'calibration_data\peaks_det105.sav'    
+    cal2 = science_dir+'calibration_data\peaks_det106.sav'  
+    cal4 = science_dir+'calibration_data\peaks_det102.sav'  
+    cal6 = science_dir+'calibration_data\peaks_det101.sav'  
+    cal3 = science_dir+'calibration_data\peaks_fe_3am_cdte_fec7_ht70_lt10.sav'  
+    cal5 = science_dir+'calibration_data\peaks_fe_3am_cdte_fec9_Al-side.sav'  
+    data_lvl2_D0 = foxsi_level1_to_level2( file0, file1, det=0, calib=cal0, /ground, year=2018)  
+    data_lvl2_D2 = foxsi_level1_to_level2( file0, file1, det=2, calib=cal2, /ground, year=2018)  
+    data_lvl2_D4 = foxsi_level1_to_level2( file0, file1, det=4, calib=cal4, /ground, year=2018)  
+    data_lvl2_D6 = foxsi_level1_to_level2( file0, file1, det=6, calib=cal6, /ground, year=2018)  
+    data_lvl2_D5 = foxsi_level1_to_level2( file0, file1, det=5, /cdte, calib=cal5, /ground, year=2018)  
+    data_lvl2_D3 = foxsi_level1_to_level2( file0, file1, det=3, /cdte, calib=cal3, /ground, year=2018)  
+    save, data_lvl2_D0, data_lvl2_D2, data_lvl2_D3, data_lvl2_D4, data_lvl2_D5, data_lvl2_D6, filename='foxsi_level2_data_ground.sav'  
+
+Message in the IDL terminal:
+
+    % RESTORE: Portable (XDR) SAVE/RESTORE file.  
+    % RESTORE: Save file written by SMusset@DESKTOP-2FN0GSE, Thu Dec 06 15:12:18 2018.  
+    % RESTORE: IDL version 8.3 (Win32, x86_64).  
+    % RESTORE: Restored variable: DATA_LVL0_D0.  
+    % RESTORE: Restored variable: DATA_LVL0_D2.  
+    % RESTORE: Restored variable: DATA_LVL0_D3.  
+    % RESTORE: Restored variable: DATA_LVL0_D4.  
+    % RESTORE: Restored variable: DATA_LVL0_D5.  
+    % RESTORE: Restored variable: DATA_LVL0_D6.  
+    % RESTORE: Portable (XDR) SAVE/RESTORE file.  
+    % RESTORE: Save file written by SMusset@DESKTOP-2FN0GSE, Thu Dec 06 15:18:08 2018.  
+    % RESTORE: IDL version 8.3 (Win32, x86_64).  
+    % RESTORE: Restored variable: DATA_LVL1_D0.  
+    % RESTORE: Restored variable: DATA_LVL1_D2.  
+    % RESTORE: Restored variable: DATA_LVL1_D3.  
+    % RESTORE: Restored variable: DATA_LVL1_D4.  
+    % RESTORE: Restored variable: DATA_LVL1_D5.  
+    % RESTORE: Restored variable: DATA_LVL1_D6.  
+      Creating data structure.  
+    Calibrating event             0 /          628  
+      Done!  
+    % Program caused arithmetic error: Floating illegal operand  

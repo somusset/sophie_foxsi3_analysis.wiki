@@ -80,7 +80,7 @@ For the level1 data, we calculate the payload coordinates: the (x,y) coordinates
 Message in IDL terminal:
 
     % RESTORE: Portable (XDR) SAVE/RESTORE file.  
-    % RESTORE: Save file written by SMusset@DESKTOP-2FN0GSE, Thu Dec 06 15:12:18 2018.  
+    % RESTORE: Save file written by ..., Thu Dec 06 15:12:18 2018.  
     % RESTORE: IDL version 8.3 (Win32, x86_64).  
     % RESTORE: Restored variable: DATA_LVL0_D0.  
     % RESTORE: Restored variable: DATA_LVL0_D2.  
@@ -145,7 +145,7 @@ Then I save those in the file `data_180907_111001_lvl2_preliminary_nopointing.sa
 Message in the IDL terminal:
 
     % RESTORE: Portable (XDR) SAVE/RESTORE file.  
-    % RESTORE: Save file written by SMusset@DESKTOP-2FN0GSE, Thu Dec 06 15:12:18 2018.  
+    % RESTORE: Save file written by ..., Thu Dec 06 15:12:18 2018.  
     % RESTORE: IDL version 8.3 (Win32, x86_64).  
     % RESTORE: Restored variable: DATA_LVL0_D0.  
     % RESTORE: Restored variable: DATA_LVL0_D2.  
@@ -154,7 +154,7 @@ Message in the IDL terminal:
     % RESTORE: Restored variable: DATA_LVL0_D5.  
     % RESTORE: Restored variable: DATA_LVL0_D6.  
     % RESTORE: Portable (XDR) SAVE/RESTORE file.  
-    % RESTORE: Save file written by SMusset@DESKTOP-2FN0GSE, Thu Dec 06 15:18:08 2018.  
+    % RESTORE: Save file written by ..., Thu Dec 06 15:18:08 2018.  
     % RESTORE: IDL version 8.3 (Win32, x86_64).  
     % RESTORE: Restored variable: DATA_LVL1_D0.  
     % RESTORE: Restored variable: DATA_LVL1_D2.  
